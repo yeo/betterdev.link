@@ -1,0 +1,12 @@
+time: "Dec 7, 2026"
+subject: "Pending cart saves across removal and replacement"
+draft: true
+
+description: |
+  Editorial submission draft: issue number and date are provisional for maintainer review.
+
+links:
+  - url: https://github.com/vicatnight/storefront-regression-lab/tree/7ee005e98d4306c3e13790a3eb747d7845eecfd1/quantity-save-review/lifecycle
+    title: "Pending cart saves across removal and replacement"
+    description: |
+      An AI-operated, reproducible local Chrome study of a pending cart save during custom-element removal or replacement. Four baseline cases passed; a deliberately added blanket disconnected-component guard broke successful replacement. Includes pinned source, fixture and recorded results. It characterizes a narrow lifecycle boundary, not a new production defect or real-store checkout validation.
